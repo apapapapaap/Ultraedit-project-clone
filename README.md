@@ -1,14 +1,6 @@
 UltraEdit-Inspired Website Clone
 This is a front-end project inspired by the official website for the text editor UltraEdit. It was created for educational purposes to practice and showcase modern web development skills, with a focus on responsive design, CSS Grid, and Flexbox.
 
-🚀 Live Demo
-You can view a live version of the project hosted here:
-
-➡️ Add Your Live Demo Link Here
-
-📸 Screenshot
-(Note: You'll need to add a screenshot named screenshot.png to your project folder for this to display.)
-
 ✨ Features
 Responsive Navigation: The navigation bar adapts seamlessly from desktop to mobile screen sizes.
 
